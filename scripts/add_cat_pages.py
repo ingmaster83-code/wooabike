@@ -367,3 +367,6 @@ def run():
 
 if __name__ == "__main__":
     run()
+    sys.modules.setdefault("add_cat_pages", sys.modules[__name__])
+    import add_detail_pages
+    add_detail_pages.run()
